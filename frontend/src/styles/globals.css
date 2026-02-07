@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@plugin "daisyui" {
+  themes: bumblebee --default;
+}
+
+@font-face {
+  font-family: "Aclonica";
+  src: url("./Aclonica-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-aclonica {
+  font-family: "Aclonica", Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body,
+#__next {
+  height: 100%;
+}
+
+body,
+#__next {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex-grow: 1;
+}
+/* Force le curseur main sur TOUS les boutons et liens de l'application */
+button, 
+a, 
+input[type="button"], 
+input[type="submit"],
+[role="button"] {
+  cursor: pointer !important;
+}
